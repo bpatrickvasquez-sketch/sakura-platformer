@@ -1,0 +1,6 @@
+[submodule "offline vanilla sakura website game"]
+	path = offline vanilla sakura website game
+	url = https://github.com/bpatrickvasquez-sketch/offline-vanilla-sakura-website-game.git
+[submodule "website folder"]
+	path = website folder
+	url = https://github.com/bpatrickvasquez-sketch/offline-sakuras-folder.git

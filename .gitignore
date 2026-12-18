@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# CMake build output
+/build/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile
+compile_commands.json
+
+# Compiled binaries and debugger symbols
+/Platformer
+/platformer
+*.dSYM/
+*.o
+*.a

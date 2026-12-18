@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Offline Sakura</title>
+    <header>your wifi should be on shortly</header>
+    <link rel="stylesheet" href="platformer.css">
+</head>
+<body>
+    <h1 id="game-title">Offline Sakura</h1>
+    <button id="start-button" aria-label="Start Game">Start Game</button>
+    <button id="stop-button" aria-label="Stop Game">Stop</button>
+
+    <div id="game">
+        <div id="score">Score: 0</div>
+
+        <div id="player" aria-label="Player">
+            <img src="assets/Love.png" alt="Player">
+            <img src="assets/Love2.png" alt="Player">
+        </div>
+
+        <div id="platform"></div>
+        <div id="enemy-layer"></div>
+    </div>
+
+    <script src="platformer.js"></script>
+</body>
+</html>

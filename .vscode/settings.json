@@ -1,0 +1,13 @@
+{
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/**",
+    "/opt/local/include"
+  ],
+  "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+  "files.associations": {
+    "*.cpp": "cpp",
+    "*.h": "cpp",
+    "*.hpp": "cpp"
+  }
+}

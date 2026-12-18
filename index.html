@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Type game</title>
+</head>
+<body>
+    <main class="game-card">
+        <h1>Ready to test your typing skills?</h1>
+        <img src="tpexels-jakubzerdzicki-36497969.jpg" alt="Typing Game Image">
+        <p class="start-text">click to start</p>
+        <p id="word-display">apple</p>
+        <label for="typing-input">Type here:</label>
+        <div class="controls">
+            <input id="typing-input" type="text" aria-label="Typing input">
+            <button id="start-button">Start</button>
+        </div>
+        <div class="stats">
+            <p id="timer">Time: 0s</p>
+            <p id="score">Score: 0</p>
+            <p id="accuracy">Accuracy: 0%</p>
+            <p id="wpm">WPM: 0</p>
+            <button id="reset-button">Reset</button>
+        </div>
+    </main>
+    <script src="webStart.js"></script>
+</body>
+</html>

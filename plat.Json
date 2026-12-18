@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build SFML Project",
+      "type": "shell",
+      "command": "bash -lc 'if [ -d /opt/homebrew/include/SFML ]; then INCLUDE=/opt/homebrew/include; LIB=/opt/homebrew/lib; elif [ -d /usr/local/include/SFML ]; then INCLUDE=/usr/local/include; LIB=/usr/local/lib; else echo \"SFML not found. Install it with: brew install sfml\"; exit 1; fi; g++ -std=c++17 \"${file}\" -I\"$INCLUDE\" -L\"$LIB\" -lsfml-graphics -lsfml-window -lsfml-system -o \"${fileDirname}/${fileBasenameNoExtension}\"'",
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ],
+  "C_Cpp.default.compilerPath": "/usr/bin/clang++"
+}
